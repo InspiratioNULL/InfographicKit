@@ -1,6 +1,11 @@
 # InfographicKit
 
-InfographicKit is a SwiftUI package for building visual, timed demonstrations. It gives you a reusable deck container, section tabs, phase navigation, playback controls, speed controls, and editable timing for every phase and section hold.
+[![iOS 17+](https://img.shields.io/badge/iOS-17%2B-blue)](https://www.apple.com/ios)
+[![macOS 14+](https://img.shields.io/badge/macOS-14%2B-lightgrey)](https://www.apple.com/macos)
+[![MIT License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![@InspiratioNULL](https://img.shields.io/badge/Author-%40InspiratioNULL-blueviolet?logo=github)](https://github.com/InspiratioNULL)
+
+InfographicKit is a SwiftUI package for building visual, timed demonstrations. It gives you a reusable deck container, section tabs, phase navigation, playback controls, speed controls, and editable timing.
 
 The included `LinkEducationDemo` executable is an example app: it uses InfographicKit to explain hard links, symbolic links, and APFS clones.
 
